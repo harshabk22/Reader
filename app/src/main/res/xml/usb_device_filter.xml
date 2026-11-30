@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB Mass Storage Class (0x08), SCSI Transparent Command Set (0x06), Bulk-Only Transport (0x50) -->
+    <usb-device class="8" subclass="6" protocol="80" />
+    <!-- Broader Mass Storage fallback for UAS/NVMe bridges exposing class 8 -->
+    <usb-device class="8" />
+</resources>

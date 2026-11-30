@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DriveVault</string>
+    <string name="nav_drives">Drives</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_transfers">Transfers</string>
+    <string name="nav_safety">Safety</string>
+    <string name="cd_app_logo">DriveVault storage shield logo</string>
+    <string name="cd_ssd_hero">External anodized USB-C solid state drive with status light</string>
+    <string name="cd_write_protect_shield">Global write protect shield toggle</string>
+    <string name="cd_navigate_up">Navigate up to parent directory</string>
+    <string name="cd_close_dialog">Close dialog</string>
+    <string name="cd_refresh_hardware">Scan USB-C hardware</string>
+    <string name="cd_toggle_view_mode">Switch between grid and list view</string>
+    <string name="cd_upload_files">Upload files to SSD</string>
+    <string name="cd_safe_eject">Safely eject connected drive</string>
+</resources>
